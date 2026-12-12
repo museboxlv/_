@@ -1,0 +1,47 @@
+
+:root{--burg:#330000;--burg2:#4d0707;--paper:#e9dcc3;--grey:#dccdb0;--ink:#2a1414;--mut:#85735a}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 .8rem/1.9 'IBM Plex Mono',monospace;overflow-x:hidden}
+h1,h2,h3,.ht{font:400 2rem/.95 'Instrument Serif',serif;text-transform:uppercase}
+.ht{font-size:clamp(2.8rem,8.5vw,5.6rem)}em{font-style:italic}a{color:inherit;text-decoration:none}
+.ar{font-family:'Amiri',serif;direction:rtl;font-size:1.6rem;text-transform:none}
+a:focus-visible,button:focus-visible{outline:2px solid var(--burg2);outline-offset:3px}
+.wrap{max-width:1000px;margin:auto;padding:0 22px}section{padding:100px 0}.dark{background:var(--burg);color:var(--paper)}.grey{background:var(--grey)}
+nav{position:fixed;inset:0 0 auto;z-index:50;background:var(--burg);color:var(--paper);height:46px}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:46px;max-width:none;padding:0 20px}
+.logo{font-size:.75rem;letter-spacing:.08em}.links{display:flex;gap:28px;align-items:center;font-size:.75rem}.links a:hover{opacity:.55}
+.burger{display:none;background:none;border:0;color:var(--paper);font-size:1.5rem;cursor:pointer}
+.cartb{background:none;border:1px solid rgba(233,220,195,.6);color:inherit;font:inherit;padding:0 12px;cursor:pointer}
+.btn{display:inline-block;font:500 .72rem 'IBM Plex Mono',monospace;text-transform:uppercase;letter-spacing:.12em;color:var(--paper);background:var(--burg);border:1px solid var(--burg);padding:14px 28px;margin:8px 6px;cursor:pointer;
+box-shadow:0 5px 0 #140000,0 14px 26px rgba(51,0,0,.35);transform:perspective(500px) translateZ(0);transition:.18s}
+.btn:hover{transform:perspective(500px) translateY(-3px) rotateX(10deg);box-shadow:0 8px 0 #140000,0 20px 34px rgba(51,0,0,.45),0 0 30px rgba(77,7,7,.5)}
+.btn:active{transform:translateY(4px);box-shadow:0 1px 0 #140000}.btn[disabled]{opacity:.5;pointer-events:none}
+.btn.red{background:transparent;color:var(--burg);box-shadow:0 5px 0 rgba(51,0,0,.3),0 14px 26px rgba(51,0,0,.15)}
+.dark .btn{background:var(--paper);color:var(--burg);border-color:var(--paper);box-shadow:0 5px 0 #9a8c72,0 14px 26px rgba(0,0,0,.45),0 0 26px rgba(233,220,195,.12)}
+.dark .btn.red{background:transparent;color:var(--paper);box-shadow:0 5px 0 #140000,0 14px 26px rgba(0,0,0,.45)}
+.hero{min-height:100vh;padding:86px 20px 50px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center}
+.mid{position:relative;width:100%;max-width:880px;display:flex;justify-content:center;margin:30px 0}
+.fr{width:min(300px,64vw);aspect-ratio:6/5;background:#1a0505;display:grid;place-items:center;overflow:hidden;box-shadow:0 0 60px rgba(0,0,0,.5)}
+.fr img{width:100%;height:100%;object-fit:cover}.fr .ar{color:var(--paper);font-size:2.2rem}
+.sig{font:400 clamp(6rem,24vw,14rem)/1 'Mrs Saint Delafield',cursive;color:var(--paper);transform:rotate(-5deg);text-shadow:0 0 40px rgba(233,220,195,.25);padding:10px 0}.sigs{font:400 2.4rem/1 'Mrs Saint Delafield',cursive}
+.cap{position:absolute;max-width:190px;text-align:left;font-size:.7rem;line-height:1.6}.cap.l{left:4%;bottom:0}.cap.r{right:4%;top:0}
+.lab{text-align:center;margin-bottom:60px;font-size:.72rem}.lab i{display:block;font-style:normal}
+.num{max-width:540px;margin:auto;position:relative}.n{display:grid;grid-template-columns:44px 1fr;margin-bottom:34px}.n span:first-child{color:#9a8a72}
+.script{position:absolute;left:50%;top:48%;transform:translateX(-50%) rotate(-5deg);white-space:nowrap;pointer-events:none;font:400 clamp(4.5rem,17vw,10rem)/1 'Mrs Saint Delafield',cursive;color:var(--burg)}
+.pills{text-align:center;margin-top:70px}.pill{display:inline-block;border:1px solid var(--burg);padding:0 14px;margin:4px;font-size:.72rem}
+section.tight{padding-bottom:0}.grid{align-items:start;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;padding:0 10px}
+.card{display:block;transform-style:preserve-3d;transition:transform .15s;padding-bottom:40px}
+.arch{overflow:hidden;background:linear-gradient(160deg,#330000,#140202)}.card:hover .arch{box-shadow:0 18px 40px rgba(51,0,0,.35)}
+.card img{width:100%;height:auto;display:block}.ph{aspect-ratio:4/5;width:100%;display:grid;place-items:center;font-size:2.4rem;color:rgba(233,220,195,.35)}
+.card h3{font-size:1.9rem;margin:8px 0 2px}.card span{color:var(--mut);font-size:.72rem}.tag{color:var(--burg2)!important}
+.contact{text-align:center}.contact p{margin-top:26px}footer{text-align:center;padding:36px 0;font-size:.7rem}
+.pp{padding-top:120px}.two{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:start}.main{max-width:520px;margin:auto}.main img{width:100%;height:auto;display:block}
+.thumbs{display:flex;gap:10px;justify-content:center;margin-top:14px}.thumbs img{width:60px;height:60px;object-fit:cover;cursor:pointer;border:1px solid var(--burg)}
+.pp h1{font-size:clamp(2.4rem,6vw,3.6rem);margin:14px 0}.meta{color:var(--mut)}.price{font:400 1.8rem 'Instrument Serif',serif;margin:14px 0 22px}
+#dr{position:fixed;top:0;right:0;height:100%;width:min(390px,100%);z-index:90;background:var(--paper);color:var(--ink);border-left:1px solid var(--burg);padding:24px;transform:translateX(105%);transition:.35s;box-shadow:-20px 0 60px rgba(0,0,0,.35);overflow:auto}
+#dr.open{transform:none}#dr h3{margin-bottom:16px}#dr .cartb{border-color:var(--burg);color:var(--burg)}.it{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid rgba(51,0,0,.2)}
+.it button{background:none;border:0;color:var(--burg);cursor:pointer;font-size:1.1rem}.tot{margin:18px 0}
+.rv{opacity:0;transform:translateY(24px);transition:1s}.rv.in{opacity:1;transform:none}
+@media(max-width:760px){.burger{display:block}.links{position:absolute;top:46px;left:0;right:0;flex-direction:column;background:var(--burg);padding:20px 0;display:none}.links.open{display:flex}
+.two{grid-template-columns:1fr;gap:30px}section{padding:70px 0}.mid{flex-direction:column;align-items:center}.cap{position:static;text-align:center;max-width:none;margin-top:14px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}

@@ -1,0 +1,50 @@
+[
+  {
+    "name": "The Ritual",
+    "medium": "Acrylic on canvas (realism)",
+    "size": "50 × 60 cm, 3 cm deep",
+    "price": 1500,
+    "sold": false,
+    "images": [
+      "the-ritual-1.jpg"
+    ],
+    "desc": "Ritual captures a quiet afternoon shared over tea between a man and his muse. Surrounded by flowers, food, and a richly patterned rug, the painting explores the beauty of simple rituals and the intimacy found in sharing an ordinary moment with someone who inspires you. Colours: blue, purple, black, yellow, beige, pink, orange, red, green and white.",
+    "slug": "the-ritual"
+  },
+  {
+    "name": "The Flower Muse",
+    "medium": "Acrylic on canvas",
+    "size": "50 × 60 cm",
+    "price": 4000,
+    "sold": false,
+    "images": [
+      "the-flower-muse-1.jpg"
+    ],
+    "desc": "A quiet gesture of affection: a man offering a pink flower to his muse.",
+    "slug": "the-flower-muse"
+  },
+  {
+    "name": "Skyliner 34",
+    "medium": "Acrylic",
+    "size": "30 × 40 cm",
+    "price": 0,
+    "sold": false,
+    "images": [
+      "skyliner-34-1.jpg"
+    ],
+    "desc": "An automotive tribute, painted with a semi-realistic, expressive touch.",
+    "slug": "skyliner-34"
+  },
+  {
+    "name": "Baba's Mustang",
+    "medium": "Acrylic",
+    "size": "30 × 60 cm",
+    "price": 0,
+    "sold": false,
+    "images": [
+      "baba-s-mustang-1.jpg"
+    ],
+    "desc": "Inspired by The Kite Runner, this work reflects on memory, sacrifice, and displacement, portraying Baba's Mustang against Kabul's landscape and kites that evoke a homeland left behind.",
+    "slug": "baba-s-mustang"
+  }
+]
